@@ -1,0 +1,37 @@
+# Dependency directories
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Database files
+*.sql
+*.db
+
+# Log files
+*.log
+
+# Temporary files
+temp/
+tmp/
+.cache/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Login details (sensitive information)
+Login Details.txt
+
+# Backup files
+*.bak
+*.backup
